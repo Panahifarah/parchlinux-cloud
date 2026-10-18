@@ -1,0 +1,8 @@
+/output/
+/tmp/
+/terraform/.terraform/
+/terraform/terraform.tfstate
+/terraform/terraform.tfstate.*
+/terraform/*.tfvars
+/terraform/*.tfvars.json
+/terraform/crash.log
