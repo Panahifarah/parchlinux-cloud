@@ -1,0 +1,12 @@
+NAME="Parch Linux"
+PRETTY_NAME="Parch Linux"
+ID=parch
+BUILD_ID=rolling
+HOME_URL="https://parchlinux.com"
+DOCUMENTATION_URL="https://wiki.parchlinux.com/en/"
+SUPPORT_URL="https://forum.parchlinux.com"
+BUG_REPORT_URL="https://forum.parchlinux.com"
+LOGO=parch-logo
+VARIANT="Virtual Machine"
+VARIANT_ID=vm
+ANSI_COLOR="0;35"
